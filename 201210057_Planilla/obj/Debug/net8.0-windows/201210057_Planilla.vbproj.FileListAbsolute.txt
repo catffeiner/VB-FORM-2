@@ -1,0 +1,17 @@
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\bin\Debug\net8.0-windows\201210057_Planilla.exe
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\bin\Debug\net8.0-windows\201210057_Planilla.deps.json
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\bin\Debug\net8.0-windows\201210057_Planilla.runtimeconfig.json
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\bin\Debug\net8.0-windows\201210057_Planilla.dll
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\bin\Debug\net8.0-windows\201210057_Planilla.pdb
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\_201210057_Planilla.Form1.resources
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\_201210057_Planilla.Resources.resources
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.vbproj.GenerateResource.cache
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.AssemblyInfoInputs.cache
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.AssemblyInfo.vb
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.vbproj.CoreCompileInputs.cache
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.dll
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\refint\201210057_Planilla.dll
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.pdb
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\201210057_Planilla.genruntimeconfig.cache
+C:\Users\CARMEN MARROQUIN\Desktop\201210057_TAREA4\201210057_Planilla\201210057_Planilla\obj\Debug\net8.0-windows\ref\201210057_Planilla.dll
